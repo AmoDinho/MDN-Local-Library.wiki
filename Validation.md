@@ -1,0 +1,1 @@
+Please refer to the [validator](https://github.com/express-validator/express-validator#express-validator) docs To gather a better way to go about validation
