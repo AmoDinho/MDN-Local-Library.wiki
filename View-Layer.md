@@ -9,4 +9,5 @@ How to use Moment to format the data.
 
 Partial Views - Like admin should have different features...Ties in with Auth. Think about this!
 
-Displaying error pages for unexpected errors!!
+Displaying error pages for unexpected errors!! Also look out for confirmation messages [before & after]
+and alerts
