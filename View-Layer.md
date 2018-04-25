@@ -5,3 +5,6 @@ Running Sass from source?
 Bootstrap?
 
 How to use Moment to format the data.
+
+
+Partial Views - Like admin should have different features...Ties in with Auth. Think about this!
