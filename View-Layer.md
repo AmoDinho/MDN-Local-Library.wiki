@@ -8,3 +8,5 @@ How to use Moment to format the data.
 
 
 Partial Views - Like admin should have different features...Ties in with Auth. Think about this!
+
+Displaying error pages for unexpected errors!!
